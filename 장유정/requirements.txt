@@ -1,0 +1,12 @@
+ultralytics>=8.2.0
+opencv-python>=4.9.0
+numpy>=1.26.0
+torch>=2.2.0
+transformers>=4.40.0
+librosa>=0.10.1
+soundfile>=0.12.1
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+
+# ffmpeg 실행 파일은 pip 패키지가 아니므로 OS에 별도 설치 필요 (오디오 추출에 사용)
