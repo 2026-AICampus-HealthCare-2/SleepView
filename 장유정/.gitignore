@@ -1,0 +1,22 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 자동 다운로드되는 모델 가중치 (코드 실행 시 자동으로 다시 받아짐)
+*.pt
+
+# 녹화 영상/오디오 (개인 데이터, 저장소에 올리지 않음)
+*.mp4
+*.wav
+*.avi
+*.mov
+
+# 학습용 이미지 데이터셋 (용량이 크므로 별도 공유)
+dataset/
+raw_frames/
+roboflow_raw/
+roboflow_bbox_raw/
+
+# 학습 결과 폴더 (ultralytics 기본 출력 경로)
+runs/
